@@ -38,3 +38,4 @@ Run a Greek street food restaurant, alone or with friends. Take orders, cut the 
 - [@d.j_teo](https://www.instagram.com/d.j_teo/) on Instagram
 - [@theodosis525](https://twitter.com/theodosis525) on Twitter
 - [DjTeo](https://discordapp.com/users/268792651610849290) on Discord
+- [@DjTeo](https://www.youtube.com/@DjTeo) on YouTube
